@@ -170,7 +170,7 @@ export default function ContactSection() {
                       value={formData.phone}
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-200 transition-all"
-                      placeholder="(956) 555-0123"
+                      placeholder="(956) 579-1750"
                       disabled={isSubmitting}
                     />
                   </div>
@@ -291,7 +291,7 @@ export default function ContactSection() {
                     <FaPhone className="w-5 h-5" />
                   </div>
                   <div>
-                    <p className="font-semibold text-lg">(956) 555-0123</p>
+                    <p className="font-semibold text-lg">(956) 579-1750</p>
                     <p className="text-cyan-100 text-sm">Available 24/7 for emergencies</p>
                   </div>
                 </a>

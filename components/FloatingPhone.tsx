@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { FaPhone } from 'react-icons/fa';
 
 export default function FloatingPhone() {
-  const phoneNumber = '9561234567';
+  const phoneNumber = '9565791750';
 
   const handleCall = () => {
     window.location.href = `tel:${phoneNumber}`;
@@ -35,7 +35,7 @@ export default function FloatingPhone() {
         {/* Tooltip */}
         <div className="absolute bottom-full right-0 mb-2 hidden group-hover:block">
           <div className="bg-gray-900 text-white text-sm px-3 py-1 rounded-lg whitespace-nowrap">
-            Call (956) 123-4567
+            Call (956) 579-1750
             <div className="absolute top-full right-4 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-gray-900"></div>
           </div>
         </div>

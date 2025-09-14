@@ -149,7 +149,7 @@ export default function HowItWorks() {
                 whileTap={{ scale: 0.95 }}
                 className="bg-white text-cyan-600 px-8 py-4 rounded-lg font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 border-2 border-cyan-100"
               >
-                Call (956) 555-0123
+                Call (956) 579-1750
               </motion.a>
             </div>
           </div>

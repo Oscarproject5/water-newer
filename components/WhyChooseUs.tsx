@@ -133,7 +133,7 @@ export default function WhyChooseUs() {
                 whileTap={{ scale: 0.95 }}
                 className="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors"
               >
-                Call (956) 123-4567
+                Call (956) 579-1750
               </motion.button>
             </div>
           </div>
