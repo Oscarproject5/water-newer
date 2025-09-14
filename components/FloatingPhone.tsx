@@ -15,7 +15,7 @@ export default function FloatingPhone() {
       initial={{ scale: 0 }}
       animate={{ scale: 1 }}
       transition={{ delay: 0.5, type: 'spring', stiffness: 260, damping: 20 }}
-      className="fixed bottom-20 right-4 md:bottom-8 md:right-8 z-40"
+      className="fixed bottom-20 right-4 z-40 md:hidden"
     >
       <motion.button
         whileHover={{ scale: 1.1 }}
