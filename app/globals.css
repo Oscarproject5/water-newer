@@ -13,3 +13,64 @@
   border: 1px solid rgba(255, 255, 255, 0.2);
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
 }
+
+/* Mobile viewport height fixes */
+@supports (-webkit-touch-callout: none) {
+  /* iOS Safari */
+  .min-h-screen {
+    min-height: -webkit-fill-available;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Ensure hero fits in mobile viewport */
+  section:first-of-type {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}
+
+/* Responsive text scaling for very small devices */
+@media (max-width: 360px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 361px) and (max-width: 414px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Bottom navigation spacing - all devices */
+body {
+  padding-bottom: 64px; /* Space for bottom nav */
+}
+
+/* Safe area for iPhones with home indicator */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Ensure content fits within viewport */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll on mobile */
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+
+  .container, main, section {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+}

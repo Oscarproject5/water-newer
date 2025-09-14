@@ -6,19 +6,12 @@ import WaterSlideshow from "./WaterSlideshow";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-[85vh] sm:min-h-[90vh] flex items-center overflow-hidden pt-16">
+    <section className="relative min-h-screen flex items-center overflow-x-hidden overflow-y-visible pt-16 pb-4">
       {/* Background with gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-cyan-50 via-white to-blue-50">
-        <div className="absolute inset-0 opacity-30">
-          <div className="absolute inset-0" style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2306b6d4' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-            backgroundSize: '60px 60px'
-          }}></div>
-        </div>
-      </div>
+      <div className="absolute inset-0 bg-gradient-to-br from-cyan-50 via-white to-blue-50"></div>
 
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-6 sm:py-8">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 items-center">
           {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -38,14 +31,14 @@ export default function HeroSection() {
             </motion.div>
 
             {/* Headline */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 sm:mb-6">
+            <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-3 sm:mb-4 md:mb-6">
               Clean, Safe, and{" "}
               <span className="gradient-text">Great-Tasting</span> Water for
               Every Home
             </h1>
 
             {/* Subheadline */}
-            <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8 leading-relaxed">
+            <p className="text-sm xs:text-base sm:text-lg lg:text-xl text-gray-600 mb-4 sm:mb-6 lg:mb-8 leading-relaxed">
               Join 2,000+ RGV families who chose Love Water for cleaner, safer water.
               Free in-home testing reveals what's really in your McAllen tap water.
             </p>
@@ -73,7 +66,7 @@ export default function HeroSection() {
             </div>
 
             {/* Trust Indicators */}
-            <div className="mt-8 sm:mt-12 flex flex-wrap gap-6 sm:gap-8 justify-center lg:justify-start">
+            <div className="mt-6 sm:mt-8 lg:mt-12 flex flex-wrap gap-4 xs:gap-6 sm:gap-8 justify-center lg:justify-start">
               <div className="flex items-center gap-2">
                 <div className="w-10 h-10 sm:w-12 sm:h-12 bg-cyan-100 rounded-full flex items-center justify-center">
                   <span className="text-cyan-600 font-bold text-sm sm:text-base">✓</span>
@@ -101,32 +94,15 @@ export default function HeroSection() {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="relative mt-8 lg:mt-0"
+            className="relative mt-6 sm:mt-8 lg:mt-0"
           >
             <div className="relative">
               {/* Decorative elements */}
-              <div className="absolute -top-10 -right-10 w-40 h-40 bg-cyan-200 rounded-full blur-3xl opacity-50"></div>
-              <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-200 rounded-full blur-3xl opacity-50"></div>
+              <div className="absolute top-0 right-0 w-32 h-32 sm:w-40 sm:h-40 bg-cyan-200 rounded-full blur-3xl opacity-50"></div>
+              <div className="absolute bottom-0 left-0 w-32 h-32 sm:w-40 sm:h-40 bg-blue-200 rounded-full blur-3xl opacity-50"></div>
 
               {/* Main Image Container - Slideshow */}
               <WaterSlideshow />
-
-              {/* Floating card */}
-              <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
-                className="absolute -bottom-4 -right-2 sm:-bottom-6 sm:-right-6 bg-white p-3 sm:p-4 rounded-xl shadow-xl scale-90 sm:scale-100"
-              >
-                <div className="flex items-center gap-2 sm:gap-3">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-cyan-400 to-cyan-600 rounded-full flex items-center justify-center">
-                    <span className="text-white text-lg sm:text-xl">⭐</span>
-                  </div>
-                  <div>
-                    <p className="font-bold text-gray-900 text-sm sm:text-base">5.0 Rating</p>
-                    <p className="text-xs sm:text-sm text-gray-600">200+ Reviews</p>
-                  </div>
-                </div>
-              </motion.div>
             </div>
           </motion.div>
         </div>
@@ -136,7 +112,7 @@ export default function HeroSection() {
       <motion.div
         animate={{ y: [0, 10, 0] }}
         transition={{ duration: 2, repeat: Infinity }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
+        className="absolute bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 hidden sm:block"
       >
         <div className="w-6 h-10 border-2 border-cyan-400 rounded-full flex justify-center">
           <div className="w-1 h-3 bg-cyan-400 rounded-full mt-2"></div>
