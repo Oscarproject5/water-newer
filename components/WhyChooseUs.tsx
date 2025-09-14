@@ -65,7 +65,7 @@ export default function WhyChooseUs() {
             Why Choose <span className="text-cyan-600">RGV Water</span>?
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We're committed to providing the Rio Grande Valley with premium water solutions and exceptional service
+            We&apos;re committed to providing the Rio Grande Valley with premium water solutions and exceptional service
           </p>
         </motion.div>
 

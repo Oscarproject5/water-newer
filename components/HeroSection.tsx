@@ -40,7 +40,7 @@ export default function HeroSection() {
             {/* Subheadline */}
             <p className="text-sm xs:text-base sm:text-lg lg:text-xl text-gray-600 mb-4 sm:mb-6 lg:mb-8 leading-relaxed">
               Join 2,000+ RGV families who chose Love Water for cleaner, safer water.
-              Free in-home testing reveals what's really in your McAllen tap water.
+              Free in-home testing reveals what&apos;s really in your McAllen tap water.
             </p>
 
             {/* CTA Buttons */}

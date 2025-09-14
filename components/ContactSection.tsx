@@ -265,7 +265,7 @@ export default function ContactSection() {
                 100% Satisfaction Guarantee
               </h4>
               <p className="text-gray-600">
-                If you're not completely satisfied with our service, we'll make it right or your money back!
+                If you&apos;re not completely satisfied with our service, we&apos;ll make it right or your money back!
               </p>
             </motion.div>
           </motion.div>
