@@ -352,20 +352,31 @@ export default function ContactSection() {
               </p>
             </div>
 
-            {/* Guarantee Badge */}
-            <motion.div
-              animate={{ scale: [1, 1.02, 1] }}
-              transition={{ duration: 2, repeat: Infinity }}
-              className="bg-white rounded-2xl p-6 shadow-lg border-2 border-cyan-200 text-center"
-            >
-              <div className="text-4xl mb-3">🏆</div>
-              <h4 className="text-xl font-bold text-gray-900 mb-2">
-                100% Satisfaction Guarantee
+            {/* Why Choose Us */}
+            <div className="bg-white rounded-2xl p-6 shadow-lg border-2 border-cyan-200">
+              <h4 className="text-xl font-bold text-gray-900 mb-4">
+                Why Choose RGV Water Solutions?
               </h4>
-              <p className="text-gray-600">
-                If you&apos;re not completely satisfied with our service, we&apos;ll make it right or your money back!
-              </p>
-            </motion.div>
+              <div className="space-y-3">
+                <div className="flex items-start gap-3">
+                  <span className="text-cyan-500 mt-1">✓</span>
+                  <p className="text-gray-600">Free water quality testing & consultation</p>
+                </div>
+                <div className="flex items-start gap-3">
+                  <span className="text-cyan-500 mt-1">✓</span>
+                  <p className="text-gray-600">Licensed & insured professionals</p>
+                </div>
+                <div className="flex items-start gap-3">
+                  <span className="text-cyan-500 mt-1">✓</span>
+                  <p className="text-gray-600">Same-day emergency service available</p>
+                </div>
+                <div className="flex items-start gap-3">
+                  <span className="text-cyan-500 mt-1">✓</span>
+                  <p className="text-gray-600">Competitive pricing with financing options</p>
+                </div>
+              </div>
+            </div>
+
           </motion.div>
         </div>
       </div>
