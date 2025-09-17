@@ -5,7 +5,7 @@ import { FaStar, FaQuoteLeft } from "react-icons/fa";
 
 const testimonials = [
   {
-    name: "Maria Rodriguez",
+    name: "Carmen Gonzalez",
     location: "Brownsville, TX",
     rating: 5,
     text: "The water in our home has never been better! The installation team was professional and cleaned up after themselves. Our skin feels softer, and the water tastes amazing.",
