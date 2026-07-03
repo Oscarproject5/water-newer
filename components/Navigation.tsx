@@ -25,7 +25,7 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <Image
-              src="/images/image copy 7.png"
+              src="/images/logo.webp"
               alt="Love Water - Clean Water for Everyone"
               width={50}
               height={50}

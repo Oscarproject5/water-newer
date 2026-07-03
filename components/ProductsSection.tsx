@@ -18,7 +18,7 @@ const products = [
   {
     name: "IntelliClear 600 RO System",
     icon: <FaWater className="w-8 h-8" />,
-    image: "/intelliclear-ro.png",
+    image: "/intelliclear-ro.webp",
     description: "Advanced reverse osmosis technology for pure, safe drinking water. Filters out chlorine, lead, bacteria, and other contaminants.",
     features: ["6-Stage Filtration", "NSF Certified", "Quick Change Filters", "Compact Design"],
     price: "Starting at $599",
@@ -38,7 +38,7 @@ const products = [
   {
     name: "Whole House System",
     icon: <FaHome className="w-8 h-8" />,
-    image: "/whole-house-system.png",
+    image: "/whole-house-system.webp",
     description: "Filters every tap in the home. Delivers clean, soft water for drinking, bathing, and laundry.",
     features: ["Complete Coverage", "Sediment Removal", "Chlorine Reduction", "Scale Prevention"],
     price: "Starting at $2,499",
