@@ -15,7 +15,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <Image
-                src="/images/image copy 7.png"
+                src="/images/logo.webp"
                 alt="Love Water - Clean Water for Everyone"
                 width={45}
                 height={45}

@@ -1,18 +1,18 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Home, Droplets, Phone, Info, Calendar } from 'lucide-react';
+import { FaHome, FaTint, FaPhone, FaInfoCircle, FaCalendarAlt } from 'react-icons/fa';
+
+const navItems = [
+  { href: '#home', label: 'Home', icon: FaHome, id: 'home' },
+  { href: '#products', label: 'Products', icon: FaTint, id: 'products' },
+  { href: '#about', label: 'About', icon: FaInfoCircle, id: 'about' },
+  { href: '#process', label: 'Process', icon: FaCalendarAlt, id: 'process' },
+  { href: '#contact', label: 'Contact', icon: FaPhone, id: 'contact' },
+];
 
 const BottomNav = () => {
   const [activeSection, setActiveSection] = useState('home');
-
-  const navItems = [
-    { href: '#home', label: 'Home', icon: Home, id: 'home' },
-    { href: '#products', label: 'Products', icon: Droplets, id: 'products' },
-    { href: '#about', label: 'About', icon: Info, id: 'about' },
-    { href: '#process', label: 'Process', icon: Calendar, id: 'process' },
-    { href: '#contact', label: 'Contact', icon: Phone, id: 'contact' },
-  ];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,7 +38,7 @@ const BottomNav = () => {
     handleScroll();
 
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [navItems]);
+  }, []);
 
   const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
     e.preventDefault();
