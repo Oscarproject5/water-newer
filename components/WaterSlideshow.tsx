@@ -5,22 +5,22 @@ import Image from 'next/image'
 
 const slides = [
   {
-    src: '/images/close-up-kid-filling-bottle-with-water.jpg',
+    src: '/images/kid-filling-bottle.webp',
     alt: 'Child filling water bottle',
     title: 'Pure Hydration for Every Family'
   },
   {
-    src: '/images/portrait-man-home-drinking-glass-water.jpg',
+    src: '/images/man-drinking-water.webp',
     alt: 'Man drinking water',
     title: 'Clean Water, Healthy Living'
   },
   {
-    src: '/images/H2O-56SEM-R-48-1_l2.jpg',
+    src: '/images/water-softener-h2o.webp',
     alt: 'Water filtration system',
     title: 'Advanced Filtration Technology'
   },
   {
-    src: '/images/Gemini_Generated_Image_vg90hvvg90hvvg90_copy.png',
+    src: '/images/water-system.webp',
     alt: 'Crystal clear water',
     title: 'Crystal Clear Results'
   }

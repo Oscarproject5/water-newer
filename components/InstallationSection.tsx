@@ -44,7 +44,7 @@ export default function InstallationSection() {
               {/* Installation Image */}
               <div className="relative aspect-[4/3] bg-gradient-to-br from-cyan-50 to-blue-50 rounded-2xl shadow-xl overflow-hidden">
                 <Image
-                  src="/images/Gemini_Generated_Image_hneinuhneinuhnei.png"
+                  src="/images/installation-hero.webp"
                   alt="Professional water system installation"
                   fill
                   className="object-cover object-center"
